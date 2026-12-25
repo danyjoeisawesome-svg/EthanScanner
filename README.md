@@ -6,7 +6,7 @@ A free Android app that photographs papers, cleans them up, reads them and keeps
 
 Needs Android 10 or newer.
 
-1. On your phone, open the [latest release](../../releases/latest) and download the **arm64-v8a** APK. Only some older or low-cost phones need **armeabi-v7a** instead; **x86_64** is for emulators.
+1. On your phone, open the [latest release](../../releases/latest) and download the **arm64-v8a** APK. Only some older or low-cost phones need **armeabi-v7a** instead.
 2. Open the file. Android asks once for permission to install apps from your browser.
 
 To update, install the newer APK over the old one. **Do not uninstall the app first: that erases its vault.** Make a backup in Setup now and then.
