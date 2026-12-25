@@ -1,0 +1,55 @@
+# EthanScanner
+
+A free Android app that photographs papers, cleans them up, reads them and keeps them in an encrypted vault. Made for Indian hospital claims, invoices and expenses. No ads, no account, and no internet permission.
+
+## Install
+
+Needs Android 10 or newer.
+
+1. On your phone, open the [latest release](../../releases/latest) and download the **arm64-v8a** APK. Only some older or low-cost phones need **armeabi-v7a** instead; **x86_64** is for emulators.
+2. Open the file. Android asks once for permission to install apps from your browser.
+
+To update, install the newer APK over the old one. **Do not uninstall the app first: that erases its vault.** Make a backup in Setup now and then.
+
+## What it does
+
+- **Scan**: camera with edge detection, gallery photos, PDFs, or files shared from WhatsApp and email.
+- **Clean**: removes shadows and yellow light, levels tilted pages, strengthens faded thermal bills.
+- **Read**: hospital or shop name, bill number, date, total, GSTIN (checksum verified) and CGST/SGST/IGST. English and Hindi.
+- **Details from any paper**: ID cards, vehicle papers, policies, certificates, marksheets, bank papers, letters, tickets and more. Other papers keep any printed "Label: value" too. Every detail can be edited, added or removed, and all the text can be copied.
+- **Folders**: keep papers together and send a whole folder in one tap, to [EthanShare](https://github.com/danyjoeisawesome-svg/ethanshare) or any other app, as one PDF per paper or a single PDF. Setup > Send everything packs the whole vault into one ZIP with its folders.
+- **Long press** a paper, folder or claim to open or delete it. A paper's photo can be saved to the gallery first.
+- **Claims**: one folder per hospital stay, a checklist of missing papers, warnings for duplicate or out-of-window bills, and one indexed PDF for the insurer. PDFs can be kept under 5 MB, 2 MB or 500 KB.
+- **Expenses**: totals by financial year, month and category; PDF and CSV export, with a warning for bills scanned twice.
+- **Vault**: AES-256 encryption, fingerprint or PIN lock, Aadhaar masking, password-protected backup.
+
+## Good to know
+
+- The app can misread, above all on blurred, cut-off or crumpled papers. Check amounts, dates and numbers against the paper before you use them.
+- Copies you save to the phone or send to another app are not encrypted.
+- The camera screen with edge detection is Google's and runs in Google Play services, under Google's terms. Without Play services, use gallery photos or PDFs.
+- If the phone is lost or reset, a backup is the only way to get the papers back.
+
+## Build
+
+Needs JDK 17 or newer and the Android SDK (platform 36, build-tools 36.0.0).
+
+```
+gradlew.bat testDebugUnitTest      fast logic tests
+gradlew.bat assembleRelease        APKs in app/build/outputs/apk/release
+```
+
+On-device tests are in `app/src/androidTest`. Debug builds are a separate app (`com.ethanscanner.app.debug`) with their own vault, so testing does not touch real papers.
+
+To sign with your own key, create a `keystore.properties` file (`storeFile`, `storePassword`, `keyAlias`, `keyPassword`). Without it, release builds are signed with your PC's debug key. An APK signed with a different key cannot update an installed copy.
+
+## Layout
+
+- `core/`: plain Kotlin rules (bill reading, claim checklist, photo cleanup, PDF writer)
+- `data/`: vault, OCR, pictures, export
+- `ui/`: screens, drawn like an old billing-counter computer: blue screen, square boxes, one terminal font
+- `assets/ocr/`: the text recognition models
+
+## Licence
+
+[MIT](LICENSE). The bundled PaddleOCR models are Apache 2.0, the VT323 font is under the SIL Open Font License, and ONNX Runtime is MIT. See [NOTICE.txt](app/src/main/assets/ocr/NOTICE.txt).
