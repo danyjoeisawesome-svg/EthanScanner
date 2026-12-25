@@ -1,5 +1,7 @@
 # EthanScanner
 
+![EthanScanner: a crumpled bill is scanned, cleaned up and locked in a safe](docs/banner.png)
+
 A free Android app that photographs papers, cleans them up, reads them and keeps them in an encrypted vault. Made for Indian hospital claims, invoices and expenses. No ads, no account, and no internet permission.
 
 ## Install
@@ -53,3 +55,5 @@ To sign with your own key, create a `keystore.properties` file (`storeFile`, `st
 ## Licence
 
 [MIT](LICENSE). The bundled PaddleOCR models are Apache 2.0, the VT323 font is under the SIL Open Font License, and ONNX Runtime is MIT. See [NOTICE.txt](app/src/main/assets/ocr/NOTICE.txt).
+
+The banner was made with Google Gemini.
