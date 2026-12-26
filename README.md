@@ -7,9 +7,16 @@ A free Android app that photographs papers, cleans them up, reads them and keeps
 ## See it work
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/f8abfdea-dd99-497f-886a-8ed3e30b317f"><img src="docs/demo.gif" width="300" alt="Demo: a photo of a hospital bill is added, straightened, cleaned, read, put with its claim and made ready to send"></a>
+  <img src="docs/demo.gif" width="300" alt="Demo: a photo of a hospital bill is added, straightened, cleaned, read, put with its claim and made ready to send">
 </p>
-<p align="center"><a href="https://github.com/user-attachments/assets/f8abfdea-dd99-497f-886a-8ed3e30b317f">Watch the video</a> (47 seconds, no sound). Recorded in the real app. All the papers are made-up samples.</p>
+<p align="center">Recorded in the real app. All the papers are made-up samples.</p>
+
+<details>
+<summary>Watch it as a video (47 seconds, no sound)</summary>
+
+https://github.com/user-attachments/assets/f8abfdea-dd99-497f-886a-8ed3e30b317f
+
+</details>
 
 <table>
   <tr>
