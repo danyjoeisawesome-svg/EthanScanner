@@ -4,6 +4,19 @@
 
 A free Android app that photographs papers, cleans them up, reads them and keeps them in an encrypted vault. Made for Indian hospital claims, invoices and expenses. No ads, no account, and no internet permission.
 
+## See it work
+
+<p align="center">
+  <a href="docs/demo.mp4"><img src="docs/demo.gif" width="300" alt="Demo: a photo of a hospital bill is added, straightened, cleaned, read, put with its claim and made ready to send"></a>
+</p>
+<p align="center"><a href="docs/demo.mp4">Watch the video</a> (47 seconds, no sound). Recorded in the real app. All the papers are made-up samples.</p>
+
+| Finds the corners | Straightens and cleans | Reads the details |
+|:---:|:---:|:---:|
+| <img src="docs/screens/corners.png" width="240" alt="Crop screen with yellow squares on the four corners of a bill lying on a table"> | <img src="docs/screens/clean.png" width="240" alt="The same bill, now straight, white and easy to read"> | <img src="docs/screens/details.png" width="240" alt="Hospital name, kind of paper, date, total and bill number filled in from the photo"> |
+| **Tracks a claim** | **Sends one PDF** | **Adds up expenses** |
+| <img src="docs/screens/claim.png" width="240" alt="Claim screen with the total, days left and a checklist of missing papers"> | <img src="docs/screens/send.png" width="240" alt="Choices for sending a claim: one indexed PDF or one per paper, and a size limit"> | <img src="docs/screens/expenses.png" width="240" alt="Spending for the financial year, split by category"> |
+
 ## Install
 
 Needs Android 10 or newer.
